@@ -1,0 +1,20 @@
+{
+  "name": "toweringmedia/module-search-intelligence-gsc",
+  "description": "Connect Google Search Console to your Magento SEO suite with OAuth. The GSC Connector syncs real search performance data \u2014 queries, impressions, clicks, and position \u2014 directly into Search Intelligence Core for AI-assisted analysis and change-set proposals.",
+  "type": "magento2-module",
+  "homepage": "https://toweringmedia.com/search-intelligence-google-search-console-connector",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "magento/framework": ">=103.0"
+  },
+  "support": {
+    "docs": "https://toweringmedia.com/search-intelligence-google-search-console-connector",
+    "source": "https://github.com/Toweringmedia-extensions/module-search-intelligence-gsc"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ]
+  }
+}
